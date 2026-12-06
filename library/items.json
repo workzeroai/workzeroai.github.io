@@ -2,6 +2,17 @@
  "updated": "2026-10-09",
  "files": [
   {
+   "slug": "ai-carousel-process",
+   "notion": "",
+   "title": "AI로 캐러셀 만드는 4단계",
+   "desc": "질문 하나부터 규칙집까지 — 장별 피드백 질문 4개, 복붙 요청문 10개, 7일 실습표",
+   "tag": "실전 가이드",
+   "date": "2026-12-06",
+   "thumb": "thumb/ai-carousel-process.webp",
+   "url": "ai-carousel-process/",
+   "ready": true
+  },
+  {
    "slug": "futuring26",
    "notion": "",
    "title": "FUTURING 26 현장 인사이트 + 세 줄 프롬프트",
