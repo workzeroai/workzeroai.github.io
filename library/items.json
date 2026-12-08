@@ -2,6 +2,17 @@
  "updated": "2026-10-09",
  "files": [
   {
+   "slug": "nano-banana-3-prompts",
+   "notion": "",
+   "title": "나노바나나3 공식 정리 + 고쳐 쓰기 프롬프트 24",
+   "desc": "구글 공식 발표 3분 요약(새 기능·어디서 쓰나) + 골라 고치기·레이어·색·투명 배경·번역 프롬프트 24개, 업무 시나리오 3개",
+   "tag": "실전 가이드",
+   "date": "2026-12-09",
+   "thumb": "thumb/nano-banana-3-prompts.webp",
+   "url": "nano-banana-3-prompts/",
+   "ready": true
+  },
+  {
    "slug": "ax-3-floors",
    "notion": "",
    "title": "AX 시작 전 3층 점검 가이드",
