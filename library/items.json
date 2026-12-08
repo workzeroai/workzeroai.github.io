@@ -2,6 +2,17 @@
  "updated": "2026-10-09",
  "files": [
   {
+   "slug": "ax-3-floors",
+   "notion": "",
+   "title": "AX 시작 전 3층 점검 가이드",
+   "desc": "데이터 → 일의 기준·암묵지 → 에이전트 — 자가진단 15문항, 업무 기준서·에이전트 채용 카드 템플릿, 복붙 요청문 6개",
+   "tag": "실전 가이드",
+   "date": "2026-12-08",
+   "thumb": "thumb/ax-3-floors.webp",
+   "url": "ax-3-floors/",
+   "ready": true
+  },
+  {
    "slug": "ai-carousel-process",
    "notion": "",
    "title": "AI로 캐러셀 만드는 4단계",
