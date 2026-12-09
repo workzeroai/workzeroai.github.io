@@ -2,6 +2,17 @@
  "updated": "2026-10-09",
  "files": [
   {
+   "slug": "meta-muse-setup",
+   "notion": "",
+   "title": "메타 뮤즈 설치·첫 설정 가이드 + 첫 요청문 8",
+   "desc": "진짜 앱 구별법(판매자 확인), 깔자마자 할 권한 설정 5개, 승인 카드 버튼 뜻, 위험 낮은 순 요청문 8개",
+   "tag": "실전 가이드",
+   "date": "2026-12-10",
+   "thumb": "thumb/meta-muse-setup.webp",
+   "url": "meta-muse-setup/",
+   "ready": true
+  },
+  {
    "slug": "nano-banana-3-prompts",
    "notion": "",
    "title": "나노바나나3 공식 정리 + 고쳐 쓰기 프롬프트 24",
