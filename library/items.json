@@ -4482,5 +4482,387 @@
     "CLpN3zl8noQ"
    ]
   }
+ ],
+ "paths": [
+  {
+   "id": "start",
+   "title": "AI 처음 시작",
+   "desc": "AI가 뭔지, 무엇부터 익힐지 감 잡기",
+   "items": [
+    "ulJqlCPNGKI",
+    "a-xRgEsu28o",
+    "hhHkaZRwBBU",
+    "9oJySubZRSA",
+    "AuFs-oWyL48",
+    "KjKlBvX9G7w",
+    "FSXHk4hMrY8",
+    "wl5wwfEj0U4",
+    "x55Fj_syFcI",
+    "hgLI491ajG0",
+    "8nzt_xzsyq8",
+    "ddFFtFylJZE"
+   ]
+  },
+  {
+   "id": "models",
+   "title": "프롬프트·모델 고르기",
+   "desc": "잘 묻는 법을 익히고, 어떤 모델을 언제 쓸지 비교",
+   "items": [
+    "HDmBwU5uvEE",
+    "xfHbePnyiks",
+    "7eo-11K2e3c",
+    "QCkHIyEPIYo",
+    "DMQEPzSxGVk",
+    "eF3yeJuifoQ",
+    "3ogITvjOh30",
+    "5FukkI4fbiU",
+    "uzDH5ZpzyRg",
+    "Jr-jyTL2MYI",
+    "xq6S6g6BWnc"
+   ]
+  },
+  {
+   "id": "skills",
+   "title": "Claude 스킬·연결",
+   "desc": "반복 일을 스킬로 만들고 다른 앱을 붙이기",
+   "items": [
+    "m-5DjcgFmfQ",
+    "M_E460gRHIQ",
+    "zEv0lLYjUHw",
+    "npS5jzOoji8",
+    "57FpQnLTEBY",
+    "XNQBCRcwXV4",
+    "f_CC5GRbiYA"
+   ]
+  },
+  {
+   "id": "cc-basic",
+   "title": "Claude Code 기초",
+   "desc": "설치 다음 단계: 핵심 기능, 하네스, 하루 업무 세팅",
+   "items": [
+    "GoHMNm63vYg",
+    "lNum1UFDYn0",
+    "4JtB_QvKT8w",
+    "QDWFJDY2Rcw",
+    "xXS83RALMtc",
+    "t5wgKwVIUgY",
+    "MDwCtwPfFGM",
+    "bTqizdva04g",
+    "45K3zHckCnQ"
+   ]
+  },
+  {
+   "id": "cc-more",
+   "title": "Claude Code 확장·비용 아끼기",
+   "desc": "쓸 만한 저장소, 무료·저가 대안, 다시 생각해 볼 지점",
+   "items": [
+    "HhZdNYI4pJs",
+    "nkg3cquwKiw",
+    "9a6oCFbs0O8",
+    "zwQmodmp1To",
+    "dAzs_rU6080",
+    "_kK_4cOYF4o",
+    "RkNafW_Mv9w",
+    "IJS08TVGut0",
+    "Lu2WpMQaEBQ",
+    "IHnYXbZru4w"
+   ]
+  },
+  {
+   "id": "brain",
+   "title": "세컨드 브레인·AI OS",
+   "desc": "노트와 기록을 AI가 읽게 쌓고, 나만의 AI 운영체제 만들기",
+   "items": [
+    "82hCt3xH9Gc",
+    "t4XEda3CB3Q",
+    "haM_DjiA5C8",
+    "fc7Nt94kGrw",
+    "Ln5037DGN_U",
+    "UXM74bsbfIA",
+    "Puzgmzv7t3Q",
+    "1BgJuwcIn-Q",
+    "T2v2pf_uypE",
+    "HGoECgO6PdY"
+   ]
+  },
+  {
+   "id": "work-apps",
+   "title": "업무용 에이전트 앱 (Cowork·ChatGPT Work)",
+   "desc": "코딩 없이 쓰는 데스크톱 에이전트",
+   "items": [
+    "l1y3IeC_eJ0",
+    "qiqw-_6TUZ0",
+    "02esZkttfzE",
+    "JWdvTUZoN0s",
+    "9C5hLJ1bIzk"
+   ]
+  },
+  {
+   "id": "codex",
+   "title": "Codex",
+   "desc": "OpenAI 코딩 에이전트: 개념부터 실무까지",
+   "items": [
+    "DFlELTiSPk8",
+    "ZDfNfEGo7Fc",
+    "DJZISqryDfw",
+    "13_-mbhsbpE",
+    "CB5bG4mvnS0",
+    "pY5_Ux_YJjo"
+   ]
+  },
+  {
+   "id": "astra",
+   "title": "GPT-6 Astra",
+   "desc": "음성·컴퓨터 조작·자동화까지 OpenAI 최신 모델 활용",
+   "items": [
+    "I1SX22MgoPw",
+    "EKZka39wD3w",
+    "j-FffQYiPCY",
+    "9oi-b5Dvtso",
+    "FqnNL8fnUWo",
+    "s8iynp6FQtQ",
+    "yysILVsfLFM",
+    "bjDDsdSfun8",
+    "_MrumlZnGic",
+    "qrCtnDETmLo",
+    "KtMMRcEj1sk",
+    "DIogX8GZS-c",
+    "MujaqZS9wtM",
+    "TLQLfa7yH4I",
+    "eg_1NXDcoPk",
+    "DtfwNoL7Ndw"
+   ]
+  },
+  {
+   "id": "grok",
+   "title": "Grok Bot",
+   "desc": "개념 정리부터 메일 관리·에이전틱 OS까지",
+   "items": [
+    "NyfYxpXiw_0",
+    "PQBYZQqan2g",
+    "A80oOy2YuZY",
+    "aWao8F7G1Bg",
+    "qI0LbAkqQ_c",
+    "ff7om2bBLKM",
+    "DwEz1JXNajA"
+   ]
+  },
+  {
+   "id": "hermes",
+   "title": "헤르메스·Jev 개인 에이전트",
+   "desc": "내 서버에서 도는 개인 에이전트 세팅과 운영 후기",
+   "items": [
+    "j5CIK1pcf3A",
+    "gQef3d3erOs",
+    "9m8iMzEBuSU",
+    "_Pd1G33_R48",
+    "ymgH8jS6Wb8",
+    "L2K__oshGds",
+    "xpfuSPG71XI"
+   ]
+  },
+  {
+   "id": "design",
+   "title": "디자인·웹사이트 (Claude Design)",
+   "desc": "초보 사용법부터 스킬, 모션, 발표 자료까지",
+   "items": [
+    "gNgHnkJc29M",
+    "Rm1UkGX-g3w",
+    "NAumQObJEwM",
+    "pJZy4LBK3gI",
+    "L5zQU347z-c",
+    "QUI6Ug4cHnE",
+    "pUu4G2lINnk",
+    "HOXrLsVqinY",
+    "6sZAZaQ5SNU",
+    "BYQdA7kMmbA",
+    "1MMJMDsANrM",
+    "Pwkj4X-CPk4",
+    "KIiayWHqf2c",
+    "hNpC5clEbp4",
+    "fq3wx-AR6B0"
+   ]
+  },
+  {
+   "id": "media",
+   "title": "영상·이미지·음성 만들기",
+   "desc": "AI 영상 편집, AI 인플루언서, TTS, 로컬 모델",
+   "items": [
+    "7jHXoPGnA4c",
+    "EcxvHRccXnc",
+    "whU_2A0d4kQ",
+    "y-xpKr3rLBg",
+    "wnlVq-citlE",
+    "3woUlehH7B8",
+    "RXPcKFLXAbk",
+    "KaZcN1kqBMg",
+    "4jZQoxF8YmY",
+    "upJhz8I40b0",
+    "MPYS-I__Jgg",
+    "ZdTNbziWxqE",
+    "HmyjE5YP2Hk"
+   ]
+  },
+  {
+   "id": "vibe",
+   "title": "앱·서비스 바이브코딩",
+   "desc": "말로 앱과 서비스를 만들어 보기",
+   "items": [
+    "Ridz1sP9Nmc",
+    "PYjbeY8sGLs",
+    "LD0NxqDcDiY",
+    "eXswS4_5dgQ",
+    "yO4p4wipcwk"
+   ]
+  },
+  {
+   "id": "marketing",
+   "title": "Claude로 마케팅팀 꾸리기",
+   "desc": "왕초보 활용에서 스킬·에이전트 마케팅 시스템까지",
+   "items": [
+    "X8kn17oun9I",
+    "SupWhagSCm8",
+    "yCACmFTiCto",
+    "_8TUhqsgyXk",
+    "Ph-maUAiSU8",
+    "aF57uCHuXgY",
+    "8yCyUD3Nsuk",
+    "pYUxHMWJE_8",
+    "x_EO0Dz1p7g",
+    "aRnVwkY4BJo",
+    "BzS93V2zFTg",
+    "ILmwmgMcCnc",
+    "yLXLHnD4fco",
+    "cAeKDWa77xI",
+    "vXMSxajeL7M",
+    "FZzxy_0FT0o",
+    "w4nNR3olvow",
+    "yulWjh3rq28",
+    "jOuxlampW9E",
+    "8ZC1G1ezN5o",
+    "KPq4lCuW-yA",
+    "QCSmTnd2TdE",
+    "zb6uiEHmVuA",
+    "0u_n7EdU78s"
+   ]
+  },
+  {
+   "id": "ai-search",
+   "title": "AI 검색에 브랜드 띄우기 (SEO·GEO·AEO)",
+   "desc": "ChatGPT·Claude가 우리 브랜드를 추천하게",
+   "items": [
+    "6S_3OfKM-No",
+    "L-X6HIrzrBI",
+    "ZeMm6ZmiXeM"
+   ]
+  },
+  {
+   "id": "leads",
+   "title": "고객 확보 (콜드메일·DM·광고)",
+   "desc": "리드를 모으고 광고를 AI로 굴리기",
+   "items": [
+    "hUxWv-gchLQ",
+    "iJFyRWcqBNw",
+    "sbQarac6xco",
+    "kXAp1YzPcVI",
+    "9fdN-UXrsDA",
+    "eJJqHydZwl4",
+    "deZOQOoXN10",
+    "SPvNDLWPijE",
+    "f0SdOoVBeFo",
+    "1lR87PvkPEk",
+    "R2SOaieHus8"
+   ]
+  },
+  {
+   "id": "safety",
+   "title": "에이전트 고르기·안전",
+   "desc": "어떤 에이전트를 만들지, 사고 나기 전에 무엇을 막을지",
+   "items": [
+    "6LNlCpQPYFc",
+    "HIRDzMtuWFk",
+    "3OWjqky90HU",
+    "xW3egX7Vo-E",
+    "uskp9cHFcec",
+    "skpYjEGOdCs"
+   ]
+  },
+  {
+   "id": "native",
+   "title": "AI 네이티브 회사 사례",
+   "desc": "AI로 일하는 방식을 바꾼 회사·개인 이야기",
+   "items": [
+    "-jl4-8nHdH4",
+    "uMCIgRcJWMM",
+    "ynI9TZwKNcM",
+    "CVmbidt-3ro",
+    "ggFKB45anK4",
+    "tYvQq-MRyx0",
+    "B2-hh1NSEFc",
+    "G9edFGL3rKs",
+    "IXDYEF22CG8",
+    "CLpN3zl8noQ",
+    "jajEm8R9nD0",
+    "rvkjS3YoVio",
+    "_sJeuzA82LA",
+    "He-NyJjzWM0",
+    "R8EB6FvGXNs",
+    "VxsBGpSSaNU",
+    "7GTWAXCTy0o",
+    "bvGptCLDhyo"
+   ]
+  },
+  {
+   "id": "solo",
+   "title": "1인 사업·에이전시로 돈 벌기",
+   "desc": "AI로 혼자 사업하고 외주·에이전시로 수익 내기",
+   "items": [
+    "8Hu2s7sMWZg",
+    "wNyge-SHo1o",
+    "U_T06zFwhsY",
+    "z3kot_j4et8",
+    "jSUEnzXVImY",
+    "ElrC9j2XiMg",
+    "DoHPZf7jEQ4",
+    "638GQZ9UZ4w",
+    "4hKJ9X6rGFo",
+    "RnbGsSiD4dw",
+    "35am0lDsT5c",
+    "rRxZ_rC7nqg",
+    "iJqMPkQotYQ",
+    "kpILRTwELb4",
+    "tzzYHh9--0M"
+   ]
+  },
+  {
+   "id": "career",
+   "title": "AI 시대 일·커리어",
+   "desc": "생각하는 법, 몸값, 일자리, AI를 보는 관점",
+   "items": [
+    "QLLuZbuTIRc",
+    "-SffBBo40bA",
+    "MExj9f7e2RU",
+    "zHomDAviK5g",
+    "JVNVyBDwz7I",
+    "aAs7XN_9q58",
+    "wJu9-KDM41o",
+    "68HH9HVFJDM"
+   ]
+  },
+  {
+   "id": "news",
+   "title": "업계 소식·크리에이터 이야기",
+   "desc": "행사, 업계 뉴스, 유튜버 근황. 틈날 때 보기",
+   "items": [
+    "2GPCo8gqyX8",
+    "S6l3aRsecuE",
+    "XfdIhd1g6EI",
+    "GmCbzlb091A",
+    "5QmOhvVssxY",
+    "nQz6sMBSK4A",
+    "kEN2IKzxu6o",
+    "R8obO54ErYA"
+   ]
+  }
  ]
 }
